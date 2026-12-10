@@ -3,7 +3,7 @@
  "package": "aniso8601",
  "version": "1.0.0",
  "title": "مكتبة aniso8601 للغة APL",
- "description": "مكتبة aniso8601 للغة APL. كلمات عربية للغة APL تلف حزمة aniso8601.",
+ "description": "تحليل نصوص ISO 8601 بأسماء عربية: بناء التاريخ والوقت من النص.",
  "entry": "aniso8601_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
